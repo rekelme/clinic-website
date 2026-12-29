@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@theme{--color-ivory:#faf6f0;--color-blush:#efd9d5;--color-gold:#a8875a;--color-beige:#e9ddcd;--color-ink:#2b2a29}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--color-ivory);color:var(--color-ink);line-height:1.9;font-weight:300;overflow-x:clip;font-family:Vazirmatn,sans-serif;--head:Vazirmatn}
+html[lang=ar] body{font-family:Cairo,sans-serif;--head:Cairo}
+html[lang=en] body{font-family:Jost,sans-serif;--head:'Cormorant Garamond'}
+h1,h2,h3{font-family:var(--head),serif;font-weight:400;line-height:1.35}
+h2{font-size:clamp(2rem,4vw,3.2rem)}
+.btn{display:inline-block;border:1px solid var(--color-ink);padding:.8rem 2rem;transition:.3s}
+.btn:hover{background:var(--color-gold);border-color:var(--color-gold);color:#fff}
+.solid{background:var(--color-ink);color:#fff}
+.wrap{max-width:72rem;margin:auto;padding:6rem 1.5rem}
+.arch{border-radius:999px 999px 0 0}
+:focus-visible{outline:2px solid var(--color-gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
